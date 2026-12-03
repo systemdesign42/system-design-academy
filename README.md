@@ -22,7 +22,7 @@
 |    |    |    |    |    |    |    |    |    |
 |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |
 | [#](#-interview)  | [A](#a-interview)  | [](#b-interview)  | [C](#c-interview)  | [](#d-interview)  | [](#e-interview)  | [](#f-interview)  | [](#g-interview)  | [](#h-interview)  |
-| [](#i-interview)  | [](#j-interview)  | [](#k-interview)  | [L](#l-interview)  | [M](#m-interview)  | [](#n-interview)  | [](#o-interview)  | [](#p-interview)  | [](#q-interview)  |
+| [](#i-interview)  | [](#j-interview)  | [K](#k-interview)  | [L](#l-interview)  | [M](#m-interview)  | [](#n-interview)  | [](#o-interview)  | [](#p-interview)  | [](#q-interview)  |
 | [R](#r-interview)  | [S](#s-interview)  | [T](#t-interview)  | [](#u-interview)  | [](#v-interview)  | [W](#w-interview)  | [](#x-interview)  | [Y](#y-interview)  | [](#z-interview) |
 
 
@@ -362,6 +362,9 @@
 
 #### C interview
 - [System Design Interview: Design ChatGPT](https://newsletter.systemdesign.one/p/chatgpt-system-design)
+
+#### K interview
+- [Design a Distributed Key-Value Store](https://newsletter.systemdesign.one/p/key-value-store-system-design)
 
 #### L interview
 - [Live Streaming System Design](https://newsletter.systemdesign.one/p/live-streaming-system-design)
