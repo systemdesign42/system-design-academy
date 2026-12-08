@@ -441,6 +441,7 @@
 - [How to Build AI Agents That Don’t Start Over When They Fail](https://newsletter.systemdesign.one/p/durable-ai-agents)
 - [How LLM Inference Works](https://newsletter.systemdesign.one/p/how-llm-inference-works)
 - [How to make LLM Inference Faster and More Efficient](https://newsletter.systemdesign.one/p/how-to-optimize-llm-inference)
+- [How LLM Inference Works at Scale](https://newsletter.systemdesign.one/p/how-llm-inference-works-at-scale)
 
 #### K ai
 - [Design Knowledge Q&A System](https://newsletter.systemdesign.one/p/ai-based-knowledge-management-system)
