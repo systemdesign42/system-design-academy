@@ -404,6 +404,7 @@
 - [64 AI Concepts - Part 1](https://newsletter.systemdesign.one/p/ai-concepts-explained-for-beginners)
 - [64 AI Concepts - Part 2](https://newsletter.systemdesign.one/p/advanced-ai-concepts-explained)
 - [64 AI Concepts - Part 3](https://newsletter.systemdesign.one/p/advanced-ai-concepts-software-engineers)
+- [64 AI Concepts - Part 4](https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers)
 
 #### C ai
 
