@@ -14,7 +14,7 @@
 |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |:-:  |
 | [#](#-technologies)  | [A](#a-technologies)  | [B](#b-technologies)  | [C](#c-technologies)  | [D](#d-technologies)  | [](#e-technologies)  | [F](#f-technologies)  | [G](#g-technologies)  | [H](#h-technologies)  |
 | [](#i-technologies)  | [J](#j-technologies)  | [K](#k-technologies)  | [L](#l-technologies)  | [M](#m-technologies)  | [N](#n-technologies)  | [](#o-technologies)  | [P](#p-technologies)  | [Q](#q-technologies)  |
-| [R](#r-technologies)  | [S](#s-technologies)  | [T](#t-technologies)  | [](#u-technologies)  | [](#v-technologies)  | [W](#w-technologies)  | [](#x-technologies)  | [](#y-technologies)  | [](#z-technologies) |
+| [R](#r-technologies)  | [S](#s-technologies)  | [T](#t-technologies)  | [](#u-technologies)  | [V](#v-technologies)  | [W](#w-technologies)  | [](#x-technologies)  | [](#y-technologies)  | [](#z-technologies) |
 
 
 #### [System Design Interview](#System-Design-Interview-1)
@@ -341,6 +341,9 @@
 #### T technologies
 - [50 System Design Tradeoffs](https://newsletter.systemdesign.one/p/system-design-tradeoffs)
 - [How Terraform Works](https://newsletter.systemdesign.one/p/how-terraform-works-internally)
+
+#### V technologies
+- [HashiCorp Vault Explained](https://newsletter.systemdesign.one/p/hashicorp-vault-explained)
 
 #### W technologies
 
