@@ -431,6 +431,7 @@
 #### E ai
 - [29 LLM Evaluation Concepts](https://newsletter.systemdesign.one/p/llm-evals)
 - [AI Evals, Guardrails and Security](https://newsletter.systemdesign.one/p/llm-evaluation-and-guardrails)
+- [10 Essential AI Evaluation Concepts Explained Simply](https://newsletter.systemdesign.one/p/10-ai-evaluation-concepts)
 
 #### F ai
 - [How Fine Tuning Works](https://newsletter.systemdesign.one/p/llm-fine-tuning-guide-with-lora-and-qlora)
