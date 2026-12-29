@@ -233,6 +233,7 @@
 - [API Testing Techniques - Part 2](https://newsletter.systemdesign.one/p/types-of-api-testing)
 - [API Design Concepts - Part 1](https://newsletter.systemdesign.one/p/api-concepts-every-software-engineer-should-know/)
 - [API Design Concepts - Part 2](https://newsletter.systemdesign.one/p/api-concepts-for-software-engineers)
+- [API Design Principles - A Deep Dive](https://newsletter.systemdesign.one/p/api-design-principles)
 
 #### B technologies
 
